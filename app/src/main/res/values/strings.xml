@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">Demo</string>
+    <string name="title_activity_navigation_drawer">navigationDrawerActivity</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Giancarlo Ramirez</string>
+    <string name="nav_header_subtitle">"@Giancarlo_rm"</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+    <string name="menu_home">Inicio</string>
+    <string name="menu_perfil">Mi Perfil</string>
+    <string name="menu_slideshow">Mis recetas</string>
+    <string name="menu_config">Configuración</string>
+    <string name="title_activity_demo_menu">DemoMenu</string>
+    <string name="title_rice">ARROCES</string>
+    <string name="title_salad">ENSALADA</string>
+    <string name="title_activity_principal">PrincipalActivity</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="title_activity_navigation_bar">NavigationBarActivity</string>
+    <string name="title_category">Categorias</string>
+    <string name="title_novelty">Novedades</string>
+    <string name="title_coleccion">Colecciones</string>
+    <string name="title_activity_bottom_nav_bar">BottomNavBarActivity</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="title_activity_nav_bar_side">navBarSideActivity</string>
+    <string name="title_activity_botton_navbar_side">BottonNavbarSideActivity</string>
+
+    <string name="frgCfgLblSonido">Volumen</string>
+    <string name="frgCfgLblNotificaciones">Notificaciones</string>
+    <string-array name="cboIdiomas">
+        <item>Español</item>
+        <item>Quechua</item>
+        <item>Aymara</item>
+        <item>Ingles</item>
+        <item>Portugues</item>
+    </string-array>
+
+    <string-array name="Dificultad">
+        <item>Facil</item>
+        <item>Intermedio</item>
+        <item>Avanzado</item>
+    </string-array>
+
+    <string-array name="Estacion">
+        <item>Verano</item>
+        <item>Invierno</item>
+        <item>Otoño</item>
+        <item>Primavera</item>
+    </string-array>
+
+    <string-array name="Tiempo">
+        <item>Menos de 15 minutos</item>
+        <item>Entre 15 y 30 minutos</item>
+        <item>Entre 30 y 45 minutos</item>
+        <item>Entre 45 y 60 minutos</item>
+    </string-array>
+
+    <string-array name="Categorias">
+        <item>Arroces</item>
+        <item>Ensalada</item>
+        <item>Pastas y Pizzas</item>
+        <item>Verduras</item>
+        <item>Sopas,Pures y Cremas</item>
+        <item>Menestras</item>
+    </string-array>
+
+    <string-array name="Dinero">
+        <item>Economico</item>
+        <item>Costoso</item>
+    </string-array>
+    <string name="carLblMensaje">Cargando...</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="author_format">Por: %1$s</string>
+
+
+</resources>
